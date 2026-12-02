@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /crm
+Disallow: /crm.html
+Disallow: /desenvolvimento-projetos
+Disallow: /desenvolvimento-projetos.html
+
+Sitemap: https://www.triadelabs.dev.br/sitemap.xml
