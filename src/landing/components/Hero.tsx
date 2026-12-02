@@ -9,10 +9,10 @@ export function Hero() {
       <div className="container">
         <div>
           <Reveal as="p" className="label">
-            Sites, suporte em TI e segurança
+            Criação de sites · Canoas/RS e todo o Brasil
           </Reveal>
           <Reveal as="h1" id="hero-title" delay={1}>
-            Seu negócio merece um site <em>à altura.</em>
+            Criação de sites <em>à altura</em> do seu negócio.
           </Reveal>
           <Reveal as="p" className="lead" delay={2}>
             Sites profissionais, rápidos e prontos para vender. Do briefing ao ar em poucas semanas, com design sob medida e tecnologia sólida.
